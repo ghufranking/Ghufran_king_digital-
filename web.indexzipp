@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GHUFRAN KING DIGITAL</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#0a0a0a;
+color:#fff;
+}
+
+header{
+background:#111;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:1px solid #333;
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+color:#f5b400;
+}
+
+nav a{
+color:#fff;
+margin-left:18px;
+text-decoration:none;
+font-size:14px;
+}
+
+nav a:hover{
+color:#f5b400;
+}
+
+.hero{
+padding:100px 8%;
+text-align:center;
+background:linear-gradient(135deg,#111,#1a1a1a);
+}
+
+.hero h1{
+font-size:52px;
+color:#f5b400;
+}
+
+.hero p{
+font-size:18px;
+color:#ccc;
+margin-top:10px;
+}
+
+.btn{
+background:#f5b400;
+padding:12px 22px;
+border-radius:8px;
+color:#000;
+text-decoration:none;
+font-weight:600;
+display:inline-block;
+margin:10px;
+}
+
+.section{
+padding:70px 8%;
+}
+
+.section-title{
+font-size:34px;
+color:#f5b400;
+text-align:center;
+margin-bottom:35px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:20px;
+}
+
+.card{
+background:#111;
+padding:20px;
+border-radius:12px;
+border:1px solid #222;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+border-color:#f5b400;
+}
+
+.card h3{
+color:#f5b400;
+margin-bottom:10px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#111;
+border-top:1px solid #333;
+color:#aaa;
+font-size:14px;
+}
+
+.social a{
+color:#f5b400;
+margin:0 10px;
+text-decoration:none;
+}
+
+@media(max-width:600px){
+.hero h1{
+font-size:34px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">GHUFRAN KING DIGITAL</div>
+<nav>
+<a href="#">Home</a>
+<a href="#courses">Courses</a>
+<a href="#services">Services</a>
+<a href="#store">Store</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Learn • Earn • Grow Online</h1>
+<p>Digital Marketing, Freelancing, Website Development & Online Business Solutions</p>
+
+<a href="#courses" class="btn">Get Started</a>
+<a href="https://wa.me/923113106280" class="btn">WhatsApp</a>
+</section>
+
+<section class="section" id="courses">
+<h2 class="section-title">Popular Courses</h2>
+
+<div class="grid">
+<div class="card">
+<h3>Digital Marketing</h3>
+<p>Facebook, Instagram & Google Ads training.</p>
+</div>
+
+<div class="card">
+<h3>Freelancing</h3>
+<p>Fiverr, Upwork & client hunting skills.</p>
+</div>
+
+<div class="card">
+<h3>Web Development</h3>
+<p>HTML, CSS, React & WordPress training.</p>
+</div>
+
+<div class="card">
+<h3>Graphic Design</h3>
+<p>Canva, Photoshop & branding skills.</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="services">
+<h2 class="section-title">Services</h2>
+
+<div class="grid">
+<div class="card">
+<h3>SMM Panel</h3>
+<p>Instagram, TikTok & YouTube growth services.</p>
+</div>
+
+<div class="card">
+<h3>Website Development</h3>
+<p>Business, portfolio & ecommerce websites.</p>
+</div>
+
+<div class="card">
+<h3>Hosting & Domains</h3>
+<p>Fast & secure hosting solutions.</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="store">
+<h2 class="section-title">Online Store</h2>
+
+<div class="grid">
+<div class="card"><h3>Electronics</h3></div>
+<div class="card"><h3>Accessories</h3></div>
+<div class="card"><h3>Digital Products</h3></div>
+</div>
+</section>
+
+<section class="section" id="contact">
+<h2 class="section-title">Contact</h2>
+
+<p style="text-align:center;">📧 ghufranking93@gmail.com</p>
+<p style="text-align:center;">📱 +92 311 3106280</p>
+
+<div style="text-align:center;margin-top:20px;">
+<a class="btn" href="https://wa.me/923113106280">WhatsApp</a>
+<a class="btn" href="https://instagram.com/ghufran_king_dijital">Instagram</a>
+<a class="btn" href="https://t.me/ghufranking_dijital_hub">Telegram</a>
+</div>
+</section>
+
+<footer>
+© 2026 GHUFRAN KING DIGITAL - All Rights Reserved
+</footer>
+
+</body>
+</html>
